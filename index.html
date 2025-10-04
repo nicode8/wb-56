@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archedil</title>
+<style>
+body{
+margin:0;  
+    font-family: 'Merriweather', serif;
+}
+header{
+    /*Risolvere problema scrolbar orizzontale check*/
+    /*riscrivere tutte le misure in percentuali*/
+    padding-left: 6%;
+    padding-right: 6%;
+    width:100%;
+    padding-top:2%;
+    padding-bottom:2%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background-color: white;
+    z-index:7;
+    box-sizing: border-box;
+}
+header img{
+
+    width: 15%;
+    height: auto;
+}
+header a{
+    margin-left:2rem;;
+    color:black;
+    text-decoration:none;
+    font-size:20pt;
+    position: relative;
+    padding-bottom:2%;
+}
+#link a:hover{
+    color: #928469;
+}
+#link a::after{
+    content: "";         
+    position: absolute;
+    left: 0;
+    bottom: 0;          
+    width: 0;             
+    height: 5%;          
+    background-color: #928469;
+    transition: width 0.3s ease; 
+}
+#link a:hover::after{
+    width:100%;
+}
+article{
+    padding-top:10%;
+    z-index:1;
+    
+}
+#container-home-img img{
+    width:100%;
+    height:auto;
+
+
+}
+#container-home-img{
+    position:relative;
+    
+}
+#container-home-img img{
+    position:relative;
+    filter: blur(3px);
+}
+#text{
+    position:absolute;
+    top:20%;
+    left:25%;
+    font-size:50pt;
+    color:white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    word-wrap: break-word;
+}
+#container-home-img button{
+    position:absolute;
+    bottom:23%;
+    left: 40%;
+    right: 40%;
+    width:20%;
+    height:22%;
+    background-color: #928469;
+    color:white;
+    font-size: 40pt;
+    border: none;
+    border-radius: 15px;
+    font-weight: bold;
+}
+#container-home-img button:hover{
+    background-color: white;
+    color:#928469;
+    font-weight: bold;
+}
+#container-recensioni{
+    margin-top:10%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom:15%;
+    
+
+}
+.recensioni{
+    padding-left:3%;
+    padding-right: 3%;
+    font-style:italic;
+    font-size:13pt;
+    width:15%;
+    height:21rem;
+    border-radius:15px;
+    border: 2px solid #928469;
+}
+
+.container-img-recensioni{
+    display: flex;
+    justify-content: center;
+    margin-bottom:2%;
+}
+
+.container-img-recensioni img{
+    padding-top:1rem;
+    width:15rem;
+}
+
+footer{
+    width:100%;
+    height:25rem;
+    background-color: #928469;
+    padding-top:1%;
+    padding-left:3%;
+    box-sizing: border-box;
+    
+
+}
+#container-contatti-titolo{
+    color: white;
+    font-size: 25pt;
+
+}
+#container-contatti-testo{
+    color:white;
+    font-size: 14pt;;
+
+}
+
+@media screen AND (max-width: 720px) /*h=1280*/
+{
+    * {
+  box-sizing: border-box;
+}
+body{
+    margin:0;
+    
+    
+}
+header{
+    
+    padding-left: 1%;
+    padding-right: 9%;
+    max-width: 100%;
+    padding-top:2%;
+    padding-bottom:2%;
+   
+}
+header img{
+    width:40%;
+    height:auto;
+}
+header a{
+    margin-left:1rem;;
+    font-size:16pt;
+    padding-bottom:2%;
+}
+
+#link a::after{             
+    height: 5%;          
+}
+#link a:hover::after{
+    width:100%;
+}
+article{
+    padding-top:10%;
+    
+}
+#container-home-img img{
+    width:100%;
+    height:25rem;
+
+
+}
+#text{
+    
+    top:25%;
+    left:20%;
+    font-size:30pt;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    
+}
+#container-home-img button{
+    
+    bottom:10%;
+    left: 38%;
+    right: 38%;
+    width:24%;
+    height:22%;
+    font-size: 18pt;
+}
+#container-recensioni{
+    margin-top:10%;
+    margin-bottom:15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    
+
+}
+.recensioni{
+    padding-left:2%;
+    padding-right:2%;
+    margin-bottom: 10%;;
+    font-size:13pt;
+    width:50%;
+    height:20rem;
+    border-radius:15px;
+    border: 2px solid #928469;
+    display: flex;
+    flex-direction: column;
+    
+    
+
+}
+
+.container-img-recensioni{
+    
+    margin-bottom:2%;
+}
+
+.container-img-recensioni img{
+    padding-top:1%;
+    max-width: 100%;
+    box-sizing: border-box
+}
+
+footer{
+    max-width: 100%;
+    height:25rem;
+    padding-top:1%;
+    padding-left:3%;
+    
+    
+
+}
+
+#container-contatti-titolo{
+   
+    font-size: 25pt;
+    
+
+}
+#container-contatti-testo{
+    
+    font-size: 14pt;;
+
+}
+}
+@media screen AND (max-width: 480px) /*h=844*/
+{
+    * {
+  box-sizing: border-box;
+  /*outline: 2px solid red;*/
+}
+body{
+    margin:0;
+    
+    
+}
+header{
+    
+    padding-left: 1%;
+    padding-right: 0%;
+    max-width: 100%;
+    padding-top:2%;
+    padding-bottom:2%;
+   
+}
+header img{
+    width:70%;
+    height:auto;
+}
+header a{
+    margin-left:2rem;;
+    font-size:12pt;
+    padding-bottom:2%;
+    
+}
+
+#link a::after{             
+    height: 5%;          
+}
+#link a:hover::after{
+    width:100%;
+}
+article{
+    padding-top:10%;
+    
+}
+#container-home-img img{
+    width:100%;
+    height:23rem;
+
+
+}
+#text{
+    
+    top:12%;
+    left:15%;
+    font-size:30ptpt;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    
+}
+#container-home-img button{
+    
+    bottom:10%;
+    left: 32%;
+    right: 32%;
+    width:36%;
+    height:23%;
+    font-size: 15pt;
+}
+#container-recensioni{
+    margin-top:15%;
+    margin-bottom:20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    
+
+}
+.recensioni{
+    padding-left:4%;
+    padding-right:4%;
+    margin-bottom: 15%;;
+    font-size:15pt;
+    width:70%;
+    height:28rem;
+    border-radius:15px;
+    border: 2px solid #928469;
+    display: flex;
+    flex-direction: column;
+    
+    
+
+}
+
+.container-img-recensioni{
+    margin-top:4%;
+    margin-bottom:2%;
+}
+
+.container-img-recensioni img{
+    padding-top:1%;
+    max-width: 100%;
+    box-sizing: border-box
+}
+
+footer{
+    max-width: 100%;
+    height:25rem;
+    padding-top:1%;
+    padding-left:3%;
+    
+    
+
+}
+
+#container-contatti-titolo{
+   
+    font-size: 20pt;
+    
+
+}
+#container-contatti-testo{
+    
+    font-size: 14pt;;
+
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png">
+    <div id="link">
+        <a href="#">Home</a>
+        <a href="#">Chi siamo</a>
+        <a href="#">Servizi</a>
+        <a href="#">Contatti</a>
+    </div>
+
+</header>
+
+
+
+<article>
+    <div id="container-home-img">
+        <img src="img3.jpg">
+        <h1 id="text">Da oltre 10 anni nelle case dei milanesi</h1>
+        <button onClick="prev();">Richiedi un preventivo</button>
+    </div>
+    <div id="container-recensioni">
+        <div class="recensioni">
+            <div class="container-img-recensioni">
+                <img src="recensioni.png">
+            </div> 
+                <p>Dopo una notte di inferno la mia tapparella ha ceduto e ho chiamato subito Archedil... 
+                Alle 10.00 sono subito usciti e risolto il problema. Due interventi in due giorni (ieri per un problema idraulico) 
+                insomma menomale che ci sono... Professionali e onesti. Servizio immediato.. Grazie! </p>
+        </div>
+        <div class="recensioni">
+            <div class="container-img-recensioni">
+                <img src="recensioni.png">
+            </div>
+            <p>Ho avuto modo di poter collaborare con Andrea e la sua attività.
+                Un servizio di qualità con abbondante conoscenza sul proprio campo.
+                Sono specialisti nelle Ristrutturazioni Chiavi in Mano a Milano.
+                Consigliato.</p>
+        </div>
+        <div class="recensioni">
+            <div class="container-img-recensioni">
+                <img src="recensioni.png">
+            </div>
+            <p>Problema idraulico perfettamente risolto grazie alla professionalità e alla rapidità 
+                di intervento di questa impresa. Servizio di qualità, personale preparato e cordiale. 
+                Consigliato</p>
+        </div>
+    </div>
+</article>
+
+
+<footer>
+    <div id="container-contatti">
+        <div id="container-contatti-titolo">
+            <h2>Vieni a trovarci</h2>
+        </div>
+        <div id="container-contatti-testo">
+            <p>Via Giuseppe Govone 26, 20155 Milano MI</p>
+            <p>Telefono: 3406822974</p>
+            <p>email: archedil.milano@gmail.com</p>
+            <p>partita iva:</p>
+
+
+
+
+        </div>
+
+    </div>
+
+</footer>
+    
+
+
+
+<script>
+
+
+</script>
+</body>
+</html>
